@@ -264,14 +264,14 @@
     .entry ul { padding-left: 15px; margin-top: 2px; }
     .entry ul li { font-size: 11.5px; margin-bottom: 2px; }
 
-    .project-card, .project-card.compact { padding: 10px 13px; margin-bottom: 10px; border-radius: 7px; }
+    .project-card, .project-card.compact { padding: 8px 12px; margin-bottom: 7px; border-radius: 7px; }
     .proj-top { gap: 8px; margin-bottom: 1px; }
     .proj-name { font-size: 12.5px; }
-    .proj-meta { font-size: 9.5px; margin-bottom: 4px; }
+    .proj-meta { font-size: 9.5px; margin-bottom: 3px; }
     .proj-link { font-size: 9.5px; padding: 1px 7px; }
-    .proj-desc, .project-card.compact .proj-desc { font-size: 11.5px; line-height: 1.45; margin-bottom: 4px; }
-    .proj-points { padding-left: 15px; margin-bottom: 5px; }
-    .proj-points li { font-size: 11.5px; line-height: 1.42; margin-bottom: 1.5px; }
+    .proj-desc, .project-card.compact .proj-desc { font-size: 11px; line-height: 1.4; margin-bottom: 3px; }
+    .proj-points { padding-left: 15px; margin-bottom: 4px; }
+    .proj-points li { font-size: 11px; line-height: 1.38; margin-bottom: 1px; }
     .tags { gap: 3px; }
     .tag { font-size: 9px; padding: 1.5px 6px; }
 
@@ -298,7 +298,7 @@
   <header class="header">
     <div class="header-left">
       <h1>Mostafa Bahaa Eldin</h1>
-      <div class="title">Full-Stack Web Developer</div>
+      <div class="title">Full-Stack Developer</div>
     </div>
     <div class="header-right">
       <div>mostafa.bahaaeldin.dev@gmail.com</div>
@@ -311,12 +311,11 @@
   </header>
 
   <div class="summary">
-    Full-Stack Developer with production experience delivering end-to-end web applications using
-    <strong>Next.js, TypeScript, Django, PostgreSQL, and React.js</strong>. Completed the ITI Full-Stack
-    Python intensive program. Shipped a live civic services portal solo, and built client products
-    including an e-commerce store with an admin dashboard, an offline-capable Arabic ERP,
-    a digital restaurant menu and an interactive wedding invitation. Comfortable across the full
-    stack; focused on clean, maintainable code and real user impact.
+    Full-Stack Developer who builds web applications with
+    <strong>Next.js, TypeScript, Django REST and PostgreSQL</strong>. Shipped a live parliamentary
+    services portal solo, plus client products: an offline-capable Arabic ERP, an e-commerce store
+    with an order dashboard and a QR restaurant menu. Completed the ITI Full-Stack Python program
+    and is looking for a full-stack or front-end role.
   </div>
 
   <div class="body-grid">
@@ -410,11 +409,63 @@
 
     </aside>
 
-    <!-- PAGE 1: featured projects -->
+    <!-- PAGE 1: experience -->
     <main>
 
       <section class="section">
-        <div class="section-title">Featured Projects</div>
+        <div class="section-title">Experience</div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Freelance Full-Stack Developer</span>
+            <span class="entry-date">2025 – Present</span>
+          </div>
+          <div class="entry-sub">Self-employed · Alexandria, Egypt</div>
+          <ul>
+            <li>Built the Hazem El-Rayan parliamentary services portal solo: Django REST API with PostgreSQL
+            behind a Next.js front end, Arabic-first RTL interface and an admin dashboard for case management.
+            In production.</li>
+            <li>Built an Arabic offline-capable ERP as an installable PWA (Next.js 14, TypeScript): offline
+            write queue with unique request IDs to prevent lost or duplicate records, live sales and stock
+            dashboard and printable invoices.</li>
+            <li>Built the Gallery Republic e-commerce store and private order dashboard in Next.js, using
+            Google Apps Script and Google Sheets as the database.</li>
+            <li>Built a QR-code digital menu for the Alexander restaurant and an interactive digital wedding
+            invitation (Next.js).</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">WordPress Developer</span>
+            <span class="entry-date">Mar 2024 – Mar 2025</span>
+          </div>
+          <div class="entry-sub">OneHoster · Alexandria</div>
+          <ul>
+            <li>Built and customized client websites using Elementor, WooCommerce and custom post types.</li>
+            <li>Designed responsive, cross-browser layouts and applied SEO best practices.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Freelance Developer</span>
+            <span class="entry-date">Jun – Aug 2024</span>
+          </div>
+          <div class="entry-sub">Self-employed · Alexandria</div>
+          <ul>
+            <li>Delivered a custom data management system (WordPress + MySQL): advanced data linking,
+            optimized queries and a tailored front end.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- PAGE 2 (print): full width, starts on a new page -->
+    <div class="page-2">
+
+      <section class="section">
+        <div class="section-title">Projects</div>
 
         <div class="project-card">
           <div class="proj-top">
@@ -464,54 +515,6 @@
           </div>
         </div>
 
-        <div class="project-card compact">
-          <div class="proj-top">
-            <span class="proj-name">Tasbeeh app</span>
-            <a class="proj-link" href="https://tasbeeh-app-coral.vercel.app/" target="_blank">↗ Live</a>
-          </div>
-          <div class="proj-meta">Client work · Built solo</div>
-          <p class="proj-desc">Client work · Built solo
-
-Interactive digital Tasbeeh application featuring customizable counter goals, audio/haptic feedback, and persistent progress tracking. Built as an installable Progressive Web App (PWA) with offline support and custom Athkar management.
-          </p>
-          <div class="tags">
-            <span class="tag">React</span>
-            <span class="tag">Vite</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">PWA</span>
-            <span class="tag">LocalStorage</span>
-          </div>
-        </div>
-
-       
-
-      </section>
-    </main>
-
-    <!-- PAGE 2 (print): full width, starts on a new page -->
-    <div class="page-2">
-
-      <section class="section">
-        <div class="section-title">More Projects</div>
-
-         <div class="project-card compact">
-          <div class="proj-top">
-            <span class="proj-name">Alexander Restaurant Menu</span>
-            <a class="proj-link" href="https://alexander-menu-silk.vercel.app/" target="_blank">↗ Live</a>
-          </div>
-          <div class="proj-meta">Client work · Built solo</div>
-          <p class="proj-desc">
-            Black-and-gold Arabic digital menu opened by QR code: four sections (food, drinks, desserts, shisha),
-            sticky category tabs, animated item modals with photos, and a floating WhatsApp button.
-          </p>
-          <div class="tags">
-            <span class="tag">Next.js 14</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">Framer Motion</span>
-          </div>
-        </div>
-
         <div class="project-card">
           <div class="proj-top">
             <span class="proj-name">Gallery Republic — E-Commerce + Admin Dashboard</span>
@@ -537,34 +540,65 @@ Interactive digital Tasbeeh application featuring customizable counter goals, au
           </div>
         </div>
 
+        <div class="project-card">
+          <div class="proj-top">
+            <span class="proj-name">Alexander Restaurant Menu</span>
+            <a class="proj-link" href="https://alexander-menu-silk.vercel.app/" target="_blank">↗ Live</a>
+          </div>
+          <div class="proj-meta">Client work · Built solo</div>
+          <p class="proj-desc">
+            Arabic digital menu opened by QR code: four sections (food, drinks, desserts, shisha), sticky
+            category tabs, animated item modals with photos and a floating WhatsApp button.
+          </p>
+          <div class="tags">
+            <span class="tag">Next.js 14</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Framer Motion</span>
+          </div>
+        </div>
+
+        <div class="project-card compact">
+          <div class="proj-top">
+            <span class="proj-name">Tasbeeh App</span>
+            <a class="proj-link" href="https://tasbeeh-app-coral.vercel.app/" target="_blank">↗ Live</a>
+          </div>
+          <p class="proj-desc">
+            Installable PWA with customizable counter goals, audio/haptic feedback, offline support and
+            custom Athkar management.
+          </p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">PWA</span>
+            <span class="tag">LocalStorage</span>
+          </div>
+        </div>
+
         <div class="project-card compact">
           <div class="proj-top">
             <span class="proj-name">Digital Wedding Invitation</span>
             <a class="proj-link" href="https://rana-wedding.vercel.app/" target="_blank">↗ Live</a>
           </div>
-          <div class="proj-meta">Client work · Built solo</div>
           <p class="proj-desc">
-            Interactive Arabic invitation with a tap-to-open screen and music, live countdown and venue map link.
-            Guest wishes go through a server API route into Google Sheets and are read on a password-protected page.
+            Interactive Arabic invitation with a live countdown and venue map; guest wishes are saved to
+            Google Sheets through an API route.
           </p>
           <div class="tags">
             <span class="tag">Next.js 14</span>
             <span class="tag">API Routes</span>
             <span class="tag">Google Apps Script</span>
-            <span class="tag">CSS Animations</span>
           </div>
         </div>
 
-        
-
-        <div class="project-card">
+        <div class="project-card compact">
           <div class="proj-top">
             <span class="proj-name">Movie Discovery App</span>
             <a class="proj-link" href="https://movie-app-reactjs-beige.vercel.app/" target="_blank">↗ Live</a>
           </div>
           <p class="proj-desc">
-            Browse and search movies via TMDB API with session-based authentication,
-            dark mode toggle, and multi-language support.
+            Movie search with the TMDB API, session-based authentication, dark mode and multi-language support.
           </p>
           <div class="tags">
             <span class="tag">React.js</span>
@@ -574,34 +608,6 @@ Interactive digital Tasbeeh application featuring customizable counter goals, au
           </div>
         </div>
 
-      </section>
-
-      <section class="section">
-        <div class="section-title">Experience</div>
-
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">WordPress Developer</span>
-            <span class="entry-date">Mar 2024 – Mar 2025</span>
-          </div>
-          <div class="entry-sub">OneHoster · Alexandria</div>
-          <ul>
-            <li>Built and customized client websites using Elementor, WooCommerce, and custom post types.</li>
-            <li>Designed responsive, cross-browser layouts and applied SEO best practices.</li>
-          </ul>
-        </div>
-
-        <div class="entry">
-          <div class="entry-header">
-            <span class="entry-title">Freelance Developer</span>
-            <span class="entry-date">Jun – Aug 2024</span>
-          </div>
-          <div class="entry-sub">Self-Employed · Alexandria</div>
-          <ul>
-            <li>Delivered a custom data management system (WordPress + MySQL) — advanced data linking,
-            optimized queries, and a tailored frontend.</li>
-          </ul>
-        </div>
       </section>
 
     </div>
